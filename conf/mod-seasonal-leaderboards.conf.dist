@@ -1,0 +1,5 @@
+[seasonal-leaderboards]
+
+SeasonalLeaderboards.Enable = 1
+SeasonalLeaderboards.CheckInterval = 3600
+SeasonalLeaderboards.Categories = KILLS,Kills,9999;QUESTS,Quests Completed,999;PROF_BLACKSMITHING,Blacksmithing Skill,450;ARENA_RATING,Arena Rating,3000;BG_WINS,Battleground Wins,500
